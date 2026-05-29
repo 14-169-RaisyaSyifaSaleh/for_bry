@@ -1,0 +1,479 @@
+/* --- GLOBAL TYPOGRAPHY & RESET --- */
+.mainWrapper {
+  background-color: #fffafb; /* Putih soft dengan semburat pink super tipis */
+  color: #4a3b32; /* Cokelat gelap lembut untuk teks, lebih estetik dari hitam */
+  scroll-behavior: smooth;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  overflow-x: hidden;
+}
+
+.contentArea {
+  min-height: calc(100vh - 80px);
+  width: 100%;
+}
+
+/* --- LOGIN PAGE --- */
+.loginContainer {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff5f6; /* Latar belakang pink pastel sangat soft */
+}
+.loginBox {
+  text-align: center;
+  padding: 40px;
+  max-width: 350px;
+  width: 100%;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(255, 182, 193, 0.2); /* Shadow pink lembut */
+  border-radius: 16px;
+}
+.loginBox h2 {
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  color: #ff8fa3;
+}
+.loginBox p {
+  font-size: 0.85rem;
+  color: #a39284;
+  margin-bottom: 25px;
+}
+.loginInput {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-bottom: 2px solid #ffe5ec;
+  background: transparent;
+  outline: none;
+  text-align: center;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #4a3b32;
+}
+.loginInput:focus {
+  border-bottom-color: #ff8fa3;
+}
+.btnMinimalist {
+  background: #ff8fa3;
+  color: #ffffff;
+  border: none;
+  padding: 10px 30px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border-radius: 50px;
+  transition: 0.3s;
+  font-weight: 600;
+}
+.btnMinimalist:hover {
+  background: #ffb3c1;
+  transform: translateY(-2px);
+}
+.errorText {
+  color: #ff4d6d;
+  font-size: 0.85rem;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+/* --- NAVBAR (SOFT PINK & WHITE) --- */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+  background-color: rgba(255, 250, 251, 0.85);
+  backdrop-filter: blur(8px);
+  z-index: 1000;
+  border-bottom: 1px solid #ffe5ec;
+  box-sizing: border-box;
+}
+.navLogo {
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #ff8fa3;
+  cursor: pointer;
+}
+
+.navLinksWrapper {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  margin-right: 20px;
+}
+
+.navLinksWrapper button {
+  background: none;
+  border: none;
+  color: #b5a8a0; /* Warna menu pasif */
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  padding: 8px 4px;
+  white-space: nowrap;
+}
+.navLinksWrapper button:hover {
+  color: #ff8fa3;
+}
+.activeMenu {
+  color: #ff8fa3 !important;
+  border-bottom: 2px solid #ff8fa3 !important;
+}
+
+/* --- HERO SECTION (SPLIT SCREEN) --- */
+.heroSection {
+  height: 100vh;
+  display: flex;
+  width: 100%;
+  background-color: #fffafb;
+  padding-top: 80px;
+  box-sizing: border-box;
+}
+.heroLeft {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 0 5% 0 10%;
+}
+.heroContent {
+  max-width: 450px;
+}
+.heroSub {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #ff8fa3;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+.heroTitle,
+.heroSubTitle {
+  font-size: 4.5rem;
+  font-weight: 300;
+  color: #ff8fa3;
+  margin-bottom: 20px;
+  line-height: 1;
+}
+.heroDesc {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #6e5f56;
+  font-style: italic;
+  margin-bottom: 45px;
+}
+.btnExplore {
+  background: none;
+  border: none;
+  border-bottom: 1px solid #ff8fa3;
+  color: #ff8fa3;
+  padding-bottom: 5px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: 0.3s;
+  cursor: pointer;
+  text-decoration: none;
+}
+.btnExplore:hover {
+  color: #ffb3c1;
+  border-color: #ffb3c1;
+}
+
+.heroRight {
+  flex: 1;
+  height: 100%;
+  padding: 40px 10% 40px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+.heroImageWrapper {
+  width: 100%;
+  height: 75vh;
+  overflow: hidden;
+  border-radius: 24px;
+  box-shadow: 0 15px 35px rgba(255, 143, 177, 0.15);
+  background-color: #fff5f6;
+  border: 4px solid #ffffff; /* Bingkai luar putih estetik */
+}
+.heroMainImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* --- GALLERY SECTION (SOFT POLAROID) --- */
+.gallerySection {
+  padding: 140px 10% 80px 10%;
+  background-color: #fff5f6; /* Latar pink pastel lembut */
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 60px;
+}
+.sectionHeader h2 {
+  font-weight: 400;
+  color: #ff8fa3;
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+.sectionHeader p {
+  font-size: 0.9rem;
+  color: #a6958b;
+}
+.galleryGrid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.galleryCard {
+  background: #ffffff;
+  padding: 18px 18px 40px 18px;
+  box-shadow: 0 10px 25px rgba(255, 143, 177, 0.1);
+  max-width: 290px;
+  width: 100%;
+  text-align: center;
+  border-radius: 4px;
+  transition: transform 0.4s ease;
+  box-sizing: border-box;
+}
+.polaroidImageArea {
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+  background-color: #fffafb;
+}
+.galleryCard img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.galleryCard span {
+  display: block;
+  margin-top: 20px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.95rem;
+  color: #4a3b32;
+  font-weight: 600;
+}
+.galleryCard:hover {
+  transform: translateY(-10px) rotate(2deg);
+  box-shadow: 0 15px 35px rgba(255, 143, 177, 0.25);
+}
+
+/* --- REASONS SECTION --- */
+.reasonsSection {
+  padding: 140px 10% 80px 10%;
+  display: flex;
+  justify-content: center;
+  background-color: #fffafb;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+.reasonsContainer {
+  max-width: 800px;
+  width: 100%;
+}
+.reasonsContainer h2 {
+  font-weight: 400;
+  color: #ff8fa3;
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+.reasonsSub {
+  font-size: 0.9rem;
+  color: #a6958b;
+  margin-bottom: 40px;
+}
+.notesGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.noteItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #ffe5ec;
+}
+.noteNumber {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #ffbcca;
+}
+.noteItem p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #5c4d43;
+}
+
+/* --- QUIZ SECTION --- */
+.quizSection {
+  padding: 140px 10% 80px 10%;
+  background-color: #fff5f6;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+.quizBox {
+  background: #ffffff;
+  padding: 50px 40px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(255, 143, 177, 0.1);
+  text-align: center;
+  border-radius: 16px;
+  height: fit-content;
+}
+.quizBox h2 {
+  font-weight: 400;
+  color: #ff8fa3;
+  margin-bottom: 30px;
+}
+.quizProgress {
+  font-size: 0.8rem;
+  color: #ffbcca;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+.quizQuestion {
+  font-size: 1.3rem;
+  margin-bottom: 30px;
+  color: #4a3b32;
+}
+.optionsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.optionBtn {
+  background: transparent;
+  border: 1px solid #ffbcca;
+  padding: 14px;
+  font-size: 0.95rem;
+  color: #ff8fa3;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+  border-radius: 50px;
+  font-weight: 600;
+}
+.optionBtn:hover {
+  background: #ff8fa3;
+  color: #ffffff;
+  border-color: #ff8fa3;
+}
+
+/* --- WARNA FEEDBACK KUIS DINAMIS --- */
+.correctAnswer {
+  background-color: #e8f5e9 !important; /* Hijau pastel soft */
+  border-color: #4caf50 !important; /* Garis tepi hijau */
+  color: #2e7d32 !important; /* Teks hijau gelap */
+}
+
+.wrongAnswer {
+  background-color: #ffebee !important; /* Merah pastel soft */
+  border-color: #f44336 !important; /* Garis tepi merah */
+  color: #c62828 !important; /* Teks merah gelap */
+}
+
+/* Penyelarasan Tata Letak Hasil Akhir */
+.resultBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.giftSuccess h3 {
+  color: #ff8fa3;
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+.giftFailure h3 {
+  color: #ff4d6d;
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+.giftText {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #4a3b32;
+  font-style: italic;
+  background: #fff5f6;
+  padding: 20px;
+  border-left: 3px solid #ff8fa3;
+  text-align: left;
+  border-radius: 0 8px 8px 0;
+}
+
+/* Penataan untuk Input Kuis Essay */
+.quizContent form textarea {
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.quizContent form textarea:focus {
+  border-color: #ff8fa3 !important;
+  box-shadow: 0 0 8px rgba(255, 143, 177, 0.2);
+}
+
+/* --- FOOTER --- */
+.footer {
+  text-align: center;
+  padding: 40px;
+  color: #b5a8a0;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  background-color: transparent;
+}
+
+/* --- RESPONSIVE HP --- */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 20px;
+  }
+  .navLinksWrapper {
+    gap: 15px;
+    margin-right: 0;
+  }
+  .heroSection {
+    flex-direction: column;
+    height: auto;
+    padding-top: 100px;
+  }
+  .heroLeft {
+    padding: 0 20px;
+    margin-bottom: 40px;
+  }
+  .heroTitle,
+  .heroSubTitle {
+    font-size: 3.5rem;
+  }
+  .heroRight {
+    padding: 0 20px 40px 20px;
+    width: 100%;
+  }
+  .heroImageWrapper {
+    height: 50vh;
+  }
+}
